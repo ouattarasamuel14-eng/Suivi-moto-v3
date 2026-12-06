@@ -1,0 +1,30 @@
+name: suivi_moto
+description: Suivi des entrées et des dépenses de ma moto.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  share_plus: ^10.1.4
+  connectivity_plus: ^6.1.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - index.html
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "icon.png"
+  adaptive_icon_background: "#F0E4CF"
+  adaptive_icon_foreground: "icon_fg.png"
